@@ -1,0 +1,23 @@
+# Compiler files
+cache/
+out/
+
+# Broadcast logs
+broadcast/
+
+# Dependencies
+node_modules/
+lib/
+
+# Docs
+docs/
+
+# Environment
+.env
+.env.local
+
+# macOS
+.DS_Store
+
+# Next.js
+.next/
